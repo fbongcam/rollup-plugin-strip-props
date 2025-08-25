@@ -1,0 +1,9 @@
+.npmignore
+.gitignore
+.vscode
+node_modules
+/src
+
+rollup.config.js
+*.tgz
+*.zip

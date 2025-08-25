@@ -1,0 +1,30 @@
+{
+    "name": "rollup-plugin-strip-props",
+    "version": "1.0.6",
+    "description": "Rollup plugin to remove js object props",
+    "author": "fbongcam",
+    "license": "ISC",
+    "keywords": [
+        "props",
+        "strip",
+        "cleanup",
+        "remove",
+        "js",
+        "rollup",
+        "plugin"
+    ],
+    "main": "dist/index.cjs.js",
+    "module": "dist/index.esm.js",
+    "files": ["dist"],
+    "scripts": {
+        "build": "rollup -c"
+    },
+    "dependencies": {
+        "acorn": "^8.15.0",
+        "acorn-walk": "^8.3.4",
+        "magic-string": "^0.30.18"
+    },
+    "devDependencies": {
+      "rollup": "^2.79.2"
+    }
+}
